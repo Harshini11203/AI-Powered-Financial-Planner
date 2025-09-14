@@ -1,0 +1,45 @@
+/* Goal Setup Page Styles */
+.goal-setup-page {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .goal-setup-page h2 {
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+  
+  .goal-setup-page p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 30px;
+  }
+  
+  .goal-setup-page .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .goal-setup-page input {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+  }
+  
+  .goal-setup-page button {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .goal-setup-page button:hover {
+    background-color: #218838;
+  }
+  

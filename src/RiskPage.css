@@ -1,0 +1,39 @@
+/* Risk Selection Page Styles */
+.risk-selection-page {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .risk-selection-page h2 {
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+  
+  .risk-selection-page .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .risk-selection-page select {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+  }
+  
+  .risk-selection-page button {
+    width: 100%;
+    padding: 12px;
+    background-color: #ffc107;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .risk-selection-page button:hover {
+    background-color: #e0a800;
+  }
+  
